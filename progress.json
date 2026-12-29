@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:11:41.220Z",
+  "generated_at": "2026-12-29T13:46:46.216Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -159,6 +159,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-29T08:11:40.455Z",
       "last_pushed_at": "2026-12-29T08:11:40.455Z"
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-12-29T13:46:41.322Z",
+      "last_pushed_at": "2026-12-29T13:46:41.322Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
