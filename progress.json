@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:50:37.541Z",
+  "generated_at": "2026-12-29T07:51:33.722Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -82,9 +82,9 @@
       "url": "https://www.deep-ml.com/problems/1",
       "path": "problems/0001-matrix-vector-dot-product",
       "first_solved_at": "2026-12-29T07:50:36.946Z",
-      "last_pushed_at": "2026-12-29T07:50:36.946Z",
+      "last_pushed_at": "2026-12-29T07:51:33.037Z",
       "language": "python",
-      "lines": 10
+      "lines": 13
     }
   }
 }
