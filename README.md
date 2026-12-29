@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 6 problems · 1 labs · 4 math · 0 intuition
+**12** solved · 6 problems · 1 labs · 4 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-29 | [solution](math/0005-gradient-descent-updates) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-28 | [solution](math/0002-multivariate-calculus) |
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-29 | [solution](math/0003-neural-network-derivatives) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-29 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 
 ---
 
