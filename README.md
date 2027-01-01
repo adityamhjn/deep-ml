@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**21** solved · 14 problems · 1 labs · 5 math · 1 intuition
+**22** solved · 14 problems · 1 labs · 5 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2027-01-01 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-29 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 
 ---
